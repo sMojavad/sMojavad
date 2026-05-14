@@ -1,16 +1,48 @@
-## Hi there 👋
+# Mohammad Javad Hashemi
 
-<!--
-**sMojavad/sMojavad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI Product Builder building practical automation systems, AI-assisted products, and RTL-first tools for agencies.
 
-Here are some ideas to get you started:
+I'm focused on the intersection of:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- AI Automation
+- Vibe Coding
+- Product Design
+- Agency systems
+- Open-source tools
+- RTL-first user experience
+
+---
+
+## Open Source
+
+### XRP
+
+XRP is an open-source, AI-assisted agency management system for small agencies, freelancers, and service teams.
+
+It combines CRM, project management, team management, accounting, invoices, notifications, role-based access control, and RTL-first UI into one integrated dashboard.
+
+[View repository](https://github.com/sMojavad/xrp-agency-management)
+
+---
+
+## Current Direction
+
+I'm currently exploring how AI can help small teams build and operate faster through:
+
+- Internal automation tools
+- AI-powered dashboards
+- Workflow agents
+- Client/project management systems
+- AI-assisted product development
+
+---
+
+## Stack
+
+React · TypeScript · Vite · n8n · Product Design · UI/UX · AI-assisted development
+
+---
+
+## Links
+
+Instagram: [@mojavad_ai](https://instagram.com/mojavad_ai)
